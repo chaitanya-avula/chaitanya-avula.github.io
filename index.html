@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaitanya Reddy Avula | SAP CPI Consultant & Integration Developer</title>
+  <meta name="description" content="SAP CPI Consultant with 2.7+ years of experience on SAP Integration Suite, SAP BTP, SAP PI/PO, MuleSoft migrations, and B2B/EDI integrations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0a6ed1;       /* Corporate Enterprise Blue */
+      --primary-dark: #0854a0;
+      --navy: #0f2942;          /* Deep Executive Navy */
+      --bg: #f8fafc;            /* Soft Light Background */
+      --surface: #ffffff;
+      --text: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent-bg: #eff6ff;
+      --success: #0f766e;
+      --shadow-sm: 0 1px 3px rgba(15, 41, 66, 0.06);
+      --shadow-md: 0 10px 25px -5px rgba(15, 41, 66, 0.08);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .brand span {
+      color: var(--primary);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 26px;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #fff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--navy);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 84px 0 72px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-bg);
+      color: var(--primary-dark);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      border: 1px solid #bfdbfe;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      background: #10b981;
+      border-radius: 50%;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      font-weight: 800;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text);
+      margin-bottom: 28px;
+      max-width: 640px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      background: linear-gradient(135deg, var(--navy), var(--primary));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      overflow: hidden;
+      border: 4px solid var(--accent-bg);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.3rem;
+      color: var(--navy);
+    }
+
+    .stat-box span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 42px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 650px;
+    }
+
+    /* About & Skills */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .about-copy p {
+      margin-bottom: 16px;
+    }
+
+    .skills-panel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .skill-group {
+      margin-bottom: 18px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-group h4 {
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Cards Grid (Projects, Services, Blog) */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .card ul {
+      margin-left: 18px;
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Resume / Timeline */
+    .timeline-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .role-block {
+      margin-top: 18px;
+    }
+
+    .role-block h4 {
+      font-size: 1.02rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .role-block span {
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .role-block ul {
+      margin-left: 20px;
+      font-size: 0.93rem;
+    }
+
+    .role-block li {
+      margin-bottom: 6px;
+    }
+
+    .cred-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .cred-box h4 {
+      margin-bottom: 8px;
+    }
+
+    /* Testimonials */
+    .quote-card {
+      background: var(--bg);
+      border-left: 4px solid var(--primary);
+      padding: 22px 24px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .quote-card p {
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    .quote-author {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Blog */
+    .blog-link {
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+    }
+
+    .contact-info-box {
+      background: var(--navy);
+      color: #e2e8f0;
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+
+    .contact-info-box h3 {
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .contact-item {
+      margin-top: 20px;
+      font-size: 0.95rem;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: #93c5fd;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .contact-item a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fff;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: 2px solid #bfdbfe;
+      border-color: var(--primary);
+    }
+
+    #form-status {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Modal for reading Blog Articles */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 41, 66, 0.6);
+      z-index: 200;
+      padding: 24px;
+      overflow-y: auto;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      max-width: 720px;
+      width: 100%;
+      border-radius: 14px;
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.88rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid, .about-grid, .grid-3, .grid-2, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        gap: 16px;
+      }
+      nav ul.show {
+        display: flex;
+      }
+      .menu-btn {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">Chaitanya<span>.CPI</span></a>
+      <button class="menu-btn" onclick="document.getElementById('nav-menu').classList.toggle('show')">☰</button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home / Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Open to Consultant Roles & Freelance SAP CPI Projects
+        </div>
+        <h1>Chaitanya Reddy Avula</h1>
+        <div class="hero-subtitle">SAP CPI Consultant | SAP Integration Suite | SAP BTP | SAP PI/PO</div>
+        <p>
+          Helping enterprises and growing businesses design, migrate, and stabilize mission-critical SAP BTP integrations—delivering 150+ production iFlows with zero critical defects at go-live.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Work</a>
+          <a href="#resume" class="btn btn-outline">Experience &amp; Resume</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="avatar">
+          <!-- Replace with <img src="photo.jpg" alt="Chaitanya Reddy Avula"> once you add your photo -->
+          CA
+        </div>
+        <h3>Chaitanya Reddy Avula</h3>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">
+          SAP Certified Associate — Integration Developer<br/>Bengaluru, India
+        </p>
+        <div class="stat-row">
+          <div class="stat-box">
+            <strong>150+</strong>
+            <span>iFlows Migrated</span>
+          </div>
+          <div class="stat-box">
+            <strong>2.7+ Yrs</strong>
+            <span>SAP Integration Exp.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2>Translating Complex Business Processes into Reliable SAP Integrations</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>
+            If you're building or migrating enterprise integrations on SAP BTP, I'm probably the person your architect calls.
+          </p>
+          <p>
+            I'm an SAP CPI Integration Developer at Accenture with nearly 3 years of hands-on experience on SAP Integration Suite. My work sits at the intersection of legacy systems and modern cloud platforms—translating complex business processes into reliable, scalable iFlows that actually stay stable in production.
+          </p>
+          <p>
+            Over the past two years, I've migrated 150+ integration flows from SAP PI/PO and MuleSoft to SAP CPI, covering everything from adapter configuration (SOAP, IDoc, REST, OData, SFTP) and Groovy scripting to security setup (OAuth 2.0, PGP, SAML) and event-driven patterns using JMS, SAP Event Mesh, and Solace. Both migrations were for multinational FMCG clients, delivered with zero critical defects at go-live.
+          </p>
+          <p>
+            What I enjoy most is the problem-solving side of integration work: debugging a stubborn payload mismatch, optimizing an iFlow hitting latency issues under load, or designing standardized error-handling frameworks. Right now, I'm looking for a Consultant-level SAP CPI / Integration Suite role and select freelance engagements where I can take end-to-end ownership.
+          </p>
+        </div>
+
+        <div class="skills-panel">
+          <div class="skill-group">
+            <h4>SAP Platforms &amp; Systems</h4>
+            <div class="tags">
+              <span class="tag">SAP BTP</span>
+              <span class="tag">SAP Integration Suite (CPI)</span>
+              <span class="tag">SAP PI/PO</span>
+              <span class="tag">SAP Cloud Connector</span>
+              <span class="tag">SAP ECC / S/4HANA</span>
+              <span class="tag">SAP SuccessFactors</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Adapters, Scripting &amp; B2B</h4>
+            <div class="tags">
+              <span class="tag">OData</span>
+              <span class="tag">REST / SOAP / HTTPS</span>
+              <span class="tag">IDoc / XI</span>
+              <span class="tag">SFTP / AS2</span>
+              <span class="tag">JMS / ProcessDirect</span>
+              <span class="tag">Groovy Scripting</span>
+              <span class="tag">XSLT</span>
+              <span class="tag">Graphical &amp; Value Mapping</span>
+              <span class="tag">EDIFACT / TPM</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Event-Driven, Security &amp; Ops</h4>
+            <div class="tags">
+              <span class="tag">SAP Event Mesh</span>
+              <span class="tag">Solace</span>
+              <span class="tag">OAuth 2.0 / SAML</span>
+              <span class="tag">PGP &amp; SSL Certificates</span>
+              <span class="tag">SAP Cloud ALM</span>
+              <span class="tag">CPI Monitor</span>
+              <span class="tag">Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2>Featured Integration Projects</h2>
+        <p>Enterprise-scale SAP integration delivery, migrations, and B2B operations for multinational FMCG landscapes.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Project 1 -->
+        <article class="card">
+          <div class="card-meta">MuleSoft → SAP BTP (CPI) | 100+ A2A Flows</div>
+          <h3>Enterprise MuleSoft to SAP CPI Migration</h3>
+          <p>
+            Delivered end-to-end migration of 100+ A2A integrations from MuleSoft to SAP CPI with zero critical defects on production cutover, plus 20+ new high-volume business-critical iFlows.
+          </p>
+          <ul>
+            <li>Integrated SAP S/4HANA &amp; ECC with SuccessFactors and 3rd-party apps via API &amp; event-driven patterns.</li>
+            <li>Implemented async messaging with JMS, SAP Event Mesh, and Solace.</li>
+            <li>Secured interfaces using OAuth 2.0, SAML, PGP, and certificate authentication.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">SAP CPI</span>
+              <span class="tag">Event Mesh</span>
+              <span class="tag">Solace</span>
+              <span class="tag">OAuth 2.0</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <div class="card-meta">SAP PI/PO → SAP BTP (CPI) | 50+ Flows</div>
+          <h3>Legacy SAP PI/PO to Integration Suite Migration</h3>
+          <p>
+            Owned end-to-end migration of 50+ synchronous and asynchronous integration flows from legacy SAP PI/PO to SAP CPI-native adapters across SAP ECC and external systems.
+          </p>
+          <ul>
+            <li>Built complex payload transformations using Groovy scripting, XSLT, and Graphical/Value Mapping.</li>
+            <li>Replaced legacy adapters with native SOAP, IDoc, SFTP, HTTPS, REST, and OData adapters.</li>
+            <li>Standardized error handling, retry frameworks, alerting, and led CRP demonstrations.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">SAP PI/PO</span>
+              <span class="tag">Groovy</span>
+              <span class="tag">XSLT</span>
+              <span class="tag">IDoc / OData</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <div class="card-meta">B2B Operations &amp; Trading Partner Mgmt</div>
+          <h3>Regional B2B Integration &amp; Production Ops</h3>
+          <p>
+            Own end-to-end B2B integration operations for a dedicated regional FMCG landscape—ensuring uninterrupted partner communication, strict SLA adherence, and proactive monitoring.
+          </p>
+          <ul>
+            <li>Configure and maintain partner-specific AS2/SSL certificates and TPM (EDIFACT) setups.</li>
+            <li>Manage P1/P2/P3 incidents, L2/L3 debugging, and partner change requests via Cloud ALM.</li>
+            <li>Act as primary technical contact for client walkthroughs and solution validation.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">TPM / EDIFACT</span>
+              <span class="tag">AS2 / SSL</span>
+              <span class="tag">Cloud ALM</span>
+              <span class="tag">B2B Ops</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume / Experience -->
+  <section id="resume" class="section-alt">
+    <div class="container">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px;">
+        <div>
+          <span class="section-tag">Resume &amp; Credentials</span>
+          <h2>Professional Experience &amp; Recognition</h2>
+        </div>
+        <!-- Upload your PDF as resume.pdf in the same folder -->
+        <a href="resume.pdf" download class="btn btn-primary">Download Resume (PDF)</a>
+      </div>
+
+      <div class="timeline-card">
+        <div class="timeline-top">
+          <div>
+            <h3>Accenture Solutions Pvt. Ltd. — Bengaluru</h3>
+            <p style="color:var(--text-muted); font-size:0.95rem;">
+              <strong>Packaged App Development Analyst</strong> | Client: Multinational FMCG Company | Role: Integration Developer / Consultant
+            </p>
+          </div>
+          <span style="font-weight:700; color:var(--primary);">Feb 2024 – Present</span>
+        </div>
+
+        <div class="role-block">
+          <h4>Operational Support &amp; B2B Integration Management <span>May 2026 – Present</span></h4>
+          <ul>
+            <li>Own end-to-end B2B integration operations for a dedicated regional landscape—production monitoring, SLA incident management (P1/P2/P3), and partner change requests.</li>
+            <li>Configure and maintain AS2/SSL certificates and Trading Partner Management (EDIFACT) setups.</li>
+            <li>Serve as primary contact for client stakeholders on solution walkthroughs, demos, and requirement validation.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <h4>SAP PI/PO to SAP BTP (CPI) Migration <span>Nov 2025 – May 2026</span></h4>
+          <ul>
+            <li>Owned end-to-end migration of 50+ synchronous/asynchronous flows from SAP PI/PO to SAP CPI.</li>
+            <li>Developed complex Groovy scripts, XSLT, and Graphical/Value Mappings with standardized exception handling and retry logic.</li>
+          </ul>
+        </div>
+
+        <div class="role-block">
+          <h4>MuleSoft to SAP BTP (CPI) Migration <span>Jun 2024 – Oct 2025</span></h4>
+          <ul>
+            <li>Migrated 100+ A2A integrations from MuleSoft to SAP CPI with zero critical defects at go-live.</li>
+            <li>Connected SAP S/4HANA &amp; ECC with SuccessFactors and third-party apps via JMS, SAP Event Mesh, Solace, OAuth 2.0, SAML, and PGP.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="cred-box">
+          <div class="card-meta">Certification</div>
+          <h4>SAP Certified Associate — Integration Developer</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 12px;">
+            Validated expertise in SAP BTP Integration Suite, iFlow design, security, and API-driven integration.
+          </p>
+          <!-- Replace # with your Credly / SAP certificate link -->
+          <a href="#" target="_blank" style="font-size:0.88rem; font-weight:600;">View Certificate →</a>
+        </div>
+
+        <div class="cred-box">
+          <div class="card-meta">Achievement (2025)</div>
+          <h4>SAP Ascend — Certification of Appreciation</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-top:8px;">
+            Recognized among the <strong>Top 5 SAP Certified Practitioners</strong> in Accenture’s Namma Bengaluru region for technical excellence on enterprise-scale SAP integration delivery.
+          </p>
+        </div>
+
+        <div class="cred-box">
+          <div class="card-meta">Education (2019 – 2023)</div>
+          <h4>B.Tech in Electronics &amp; Communication Engineering</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-top:8px;">
+            G. Pulla Reddy Engineering College, Kurnool<br/>
+            <strong>CGPA: 7.62</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Testimonials -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Freelance &amp; Consulting</span>
+        <h2>Services Offered</h2>
+        <p>Flexible freelance and consulting support tailored to your project scope. Pricing is discussed and finalized based on requirements.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom: 48px;">
+        <div class="card">
+          <div class="card-meta">Migration Consulting</div>
+          <h3>PI/PO &amp; MuleSoft to SAP CPI Migration</h3>
+          <p>End-to-end assessment, iFlow redesign, adapter replacement, mapping conversion, and zero-defect cutover support.</p>
+          <div class="card-footer">
+            <strong>Pricing:</strong> Negotiable / Project-Based<br/>
+            <a href="#contact" style="font-size:0.88rem; font-weight:600;">Request a Quote →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">Custom Development</div>
+          <h3>iFlow Architecture, Groovy &amp; API Integration</h3>
+          <p>Custom SAP CPI development connecting S/4HANA, ECC, SuccessFactors, and third-party REST/OData/SOAP APIs with secure auth.</p>
+          <div class="card-footer">
+            <strong>Pricing:</strong> Negotiable / Hourly or Milestone<br/>
+            <a href="#contact" style="font-size:0.88rem; font-weight:600;">Request a Quote →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-meta">Optimization &amp; B2B</div>
+          <h3>B2B (TPM / EDIFACT) &amp; Performance Tuning</h3>
+          <p>Trading Partner Management setups, AS2/SSL certificate management, Cloud ALM alerting, and iFlow latency tuning.</p>
+          <div class="card-footer">
+            <strong>Pricing:</strong> Negotiable / Retainer<br/>
+            <a href="#contact" style="font-size:0.88rem; font-weight:600;">Request a Quote →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials / Recognition -->
+      <div class="grid-2">
+        <div class="quote-card">
+          <p>"Recognized among the Top 5 SAP Certified Practitioners in the Namma Bengaluru region for technical excellence and contribution to a highly complex, enterprise-scale SAP integration project."</p>
+          <div class="quote-author">— SAP Ascend Certification of Appreciation, Accenture (2025)</div>
+        </div>
+        <div class="quote-card">
+          <p>"Add a client, manager, or architect recommendation from your LinkedIn profile here to build instant trust with recruiters and small business owners."</p>
+          <div class="quote-author">— Colleague / Client Endorsement Placeholder</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Sunday Blog -->
+  <section id="blog" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Weekly Sunday Insights</span>
+        <h2>SAP Integration Blog</h2>
+        <p>Practical notes, migration lessons, and troubleshooting guides published every Sunday.</p>
+      </div>
+
+      <div id="blog-grid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2>Let’s Connect</h2>
+        <p>Looking for an SAP CPI Consultant for your team or need help with an integration project? Send a message below.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-box">
+          <h3>Direct Contact Details</h3>
+          <p style="font-size:0.94rem; color:#cbd5e1;">
+            Available for full-time Consultant roles (SAP CPI / BTP Integration Suite) and freelance consulting inquiries.
+          </p>
+
+          <div class="contact-item">
+            <strong>Email</strong>
+            <a href="mailto:avulachaitanyareddy@gmail.com">avulachaitanyareddy@gmail.com</a>
+          </div>
+
+          <div class="contact-item">
+            <strong>LinkedIn</strong>
+            <!-- Replace with your actual LinkedIn profile URL -->
+            <a href="https://www.linkedin.com" target="_blank">linkedin.com/in/chaitanya-reddy-avula</a>
+          </div>
+
+          <div class="contact-item">
+            <strong>Location</strong>
+            Bengaluru / Andhra Pradesh, India (Open to Remote &amp; Relocation)
+          </div>
+        </div>
+
+        <!-- Working Contact Form via Web3Forms (100% Free) -->
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace YOUR_WEB3FORMS_ACCESS_KEY below after getting your free key at web3forms.com -->
+          <input type="hidden" name="access_key" id="web3-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+          <input type="hidden" name="subject" value="New Portfolio Inquiry for Chaitanya Reddy Avula" />
+
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g., Rahul Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Inquiry Type</label>
+            <select id="topic" name="topic">
+              <option value="Full-Time Role">Full-Time SAP CPI Consultant Role</option>
+              <option value="Freelance Project">Freelance / Integration Consulting</option>
+              <option value="General">General Networking</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about the role or integration requirements..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          <div id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Chaitanya Reddy Avula • SAP CPI &amp; Integration Suite Consultant
+    </div>
+  </footer>
+
+  <!-- Blog Reader Modal -->
+  <div id="blog-modal" class="modal-overlay" onclick="if(event.target === this) closeModal()">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modal-meta" class="card-meta"></div>
+      <h2 id="modal-title" style="margin-bottom:16px;"></h2>
+      <div id="modal-body" style="font-size:0.98rem; line-height:1.75; color:var(--text);"></div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Starter Weekly Sunday Blog Posts (We can connect this to a Visual Editor next!)
+    const blogPosts = [
+      {
+        date: "Sunday Edition • SAP CPI Migration",
+        title: "5 Lessons from Migrating 150+ iFlows from PI/PO & MuleSoft to SAP CPI",
+        summary: "Key patterns for adapter mapping, standardized exception subprocesses, and achieving zero critical defects at go-live.",
+        content: `
+          <p>Migrating legacy integration landscapes at scale requires more than a 1-to-1 flow conversion. Across 150+ migrated interfaces in the FMCG domain, here are five practices that kept cutover smooth:</p>
+          <ul style="margin:12px 0 12px 20px;">
+            <li><strong>Standardize Error Handling Early:</strong> Build reusable exception subprocesses with clear alert payloads before migrating individual flows.</li>
+            <li><strong>Choose Native CPI Adapters Wisely:</strong> Evaluate where SAP-native OData, IDoc, or SFTP adapters simplify legacy custom modules.</li>
+            <li><strong>Keep Groovy Scripts Lean:</strong> Use Graphical or Value Mapping wherever possible and reserve Groovy for complex XML/JSON manipulation or dynamic headers.</li>
+            <li><strong>Validate Payload Edge Cases in CRP:</strong> Run Conference Room Pilots with real production-like payloads early.</li>
+            <li><strong>Monitor Throughput:</strong> Tune splitter/aggregator patterns and JMS queues before high-volume load testing.</li>
+          </ul>
+        `
+      },
+      {
+        date: "Sunday Edition • Error Handling",
+        title: "Designing Reusable Exception Subprocesses in SAP Integration Suite",
+        summary: "How to capture meaningful stack traces, route alerts cleanly, and simplify L2/L3 production support.",
+        content: `
+          <p>When managing P1/P2 incidents under strict SLAs, vague error logs slow down root-cause analysis. A well-designed exception subprocess turns a 45-minute investigation into a 5-minute fix.</p>
+          <p style="margin-top:10px;">Always capture the <code>CamelExceptionCaught</code> property, correlation ID, interface name, and business key (like Order or Delivery number) before sending alerts to SAP Cloud ALM or email.</p>
+        `
+      },
+      {
+        date: "Sunday Edition • B2B & Security",
+        title: "Managing AS2, SSL Certificates & TPM (EDIFACT) Without Downtime",
+        summary: "A practical checklist for trading partner onboarding, certificate renewal, and uninterrupted B2B messaging.",
+        content: `
+          <p>B2B integrations depend on continuous trust between trading partners. Expired AS2 or SSL certificates are one of the most preventable causes of production outages.</p>
+          <p style="margin-top:10px;">Maintain a proactive renewal calendar 30 days ahead of expiry, test dual-certificate rollover in your QA tenant where supported, and document every Trading Partner Management (TPM) agreement version.</p>
+        `
+      }
+    ];
+
+    const blogGrid = document.getElementById('blog-grid');
+    blogPosts.forEach((post, index) => {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `
+        <div class="card-meta">${post.date}</div>
+        <h3>${post.title}</h3>
+        <p>${post.summary}</p>
+        <div class="card-footer">
+          <a class="blog-link" onclick="openPost(${index})">Read Sunday Post →</a>
+        </div>
+      `;
+      blogGrid.appendChild(card);
+    });
+
+    function openPost(index) {
+      const post = blogPosts[index];
+      document.getElementById('modal-meta').textContent = post.date;
+      document.getElementById('modal-title').textContent = post.title;
+      document.getElementById('modal-body').innerHTML = post.content;
+      document.getElementById('blog-modal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('blog-modal').classList.remove('open');
+    }
+
+    // Contact Form Submission Handler
+    const form = document.getElementById('contact-form');
+    const statusEl = document.getElementById('form-status');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const key = document.getElementById('web3-key').value;
+      if (key === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+        statusEl.style.color = '#b45309';
+        statusEl.textContent = 'Form preview works! To receive emails, paste your free Web3Forms key into index.html (see setup steps).';
+        return;
+      }
+      statusEl.style.color = '#0a6ed1';
+      statusEl.textContent = 'Sending...';
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form)
+        });
+        const data = await res.json();
+        if (data.success) {
+          statusEl.style.color = '#0f766e';
+          statusEl.textContent = 'Thank you! Your message has been sent.';
+          form.reset();
+        } else {
+          statusEl.style.color = '#dc2626';
+          statusEl.textContent = 'Something went wrong. Please email avulachaitanyareddy@gmail.com directly.';
+        }
+      } catch {
+        statusEl.style.color = '#dc2626';
+        statusEl.textContent = 'Network error. Please email avulachaitanyareddy@gmail.com directly.';
+      }
+    });
+  </script>
+</body>
+</html>
